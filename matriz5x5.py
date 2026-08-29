@@ -1,5 +1,3 @@
-# Crear una matriz 5x5 llena de ceros
-matriz_ceros = [[0 for _ in range(5)] for _ in range(5)]
 
 # Crear una matriz 5x5 con números secuenciales del 1 al 25
 matriz = [
@@ -9,15 +7,20 @@ matriz = [
     [16, 17, 18, 19, 20],
     [21, 22, 23, 24, 25]
 ]
-
-# Imprimir la matriz de forma legible
-print("--- Matriz 5x5 ---")
+#matriz
+# voy a pasar a lista 
+lista = []
 for fila in matriz:
-    print(fila)
-
-# Acceder a un elemento específico: matriz[fila][columna]
-# Ejemplo: Fila 0, Columna 4 (recordando que el índice empieza en 0)
-elemento = matriz[0][4]  # Retorna 14
-print(f"\nElemento en fila 0, columna 4: {elemento}")
-
-print()
+    for columna in fila:
+        lista.append(columna)
+print( matriz)
+print(lista)
+# menor a mayor
+for pf in range(len(lista)):
+    for pc in range(pf + 1, len (lista)):
+        if lista[pf] > lista[pc]:
+            aux = lista[pf]
+            lista[pf] = lista [pc]
+            lista[pc] = aux
+print(matriz)
+print(lista)
