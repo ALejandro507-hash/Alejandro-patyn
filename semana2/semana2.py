@@ -1,38 +1,38 @@
 class Libro:
-    """Clase que representa un libro en una biblioteca."""
+    """Cla que reprenta un libro en una biblioteca."""
 
-    def __init__(self, titulo, autor, paginas):
-        # Atributos de la clase (mínimo 3 requeridos)
-        self.titulo = titulo
-        self.autor = autor
-        self.paginas = paginas
-        self.disponible = True  # Atributo adicional para controlar el estado
+    def __init__(lf, titulo, autor, paginas):
+        # Atributos de la cla (mínimo 3 requeridos)
+        lf.titulo = titulo
+        lf.autor = autor
+        lf.paginas = paginas
+        lf.disponible = True  # Atributo adicional para controlar el estado
 
     # Método 1: Muestra la información completa del libro
-    def mostrar_informacion(self):
-        estado = "Disponible" if self.disponible else "Prestado"
-        print(f"Título: {self.titulo} | Autor: {self.autor} | Páginas: {self.paginas} | Estado: {estado}")
+    def mostrar_informacion(lf):
+        estado = "Disponible" if lf.disponible el "Prestado"
+        print(f"Título: {lf.titulo} | Autor: {lf.autor} | Páginas: {lf.paginas} | Estado: {estado}")
 
     # Método 2: Cambia el estado del libro a prestado
-    def prestar_libro(self):
-        if self.disponible:
-            self.disponible = False
-            print(f"Has tomado prestado el libro '{self.titulo}'.")
-        else:
-            print(f"Lo sentimos, el libro '{self.titulo}' ya está prestado.")
+    def prestar_libro(lf):
+        if lf.disponible:
+            lf.disponible = Fal
+            print(f"Has tomado prestado el libro '{lf.titulo}'.")
+        el:
+            print(f"Lo ntimos, el libro '{lf.titulo}' ya está prestado.")
 
     # Método 3 (Extra): Cambia el estado del libro a disponible nuevamente
-    def devolver_libro(self):
-        if not self.disponible:
-            self.disponible = True
-            print(f"Has devuelto el libro '{self.titulo}'. ¡Gracias!")
-        else:
-            print(f"El libro '{self.titulo}' ya se encontraba en la biblioteca.")
+    def devolver_libro(lf):
+        if not lf.disponible:
+            lf.disponible = True
+            print(f"Has devuelto el libro '{lf.titulo}'. ¡Gracias!")
+        el:
+            print(f"El libro '{lf.titulo}' ya  encontraba en la biblioteca.")
 
 
 # --- Ejecución principal y creación de objetos ---
 if __name__ == "__main__":
-    # Creación de al menos dos objetos diferentes a partir de la clase Libro
+    # Creación de al menos dos objetos diferentes a partir de la cla Libro
     libro1 = Libro("Cien años de soledad", "Gabriel García Márquez", 471)
     libro2 = Libro("Don Quijote de la Mancha", "Miguel de Cervantes", 863)
 
