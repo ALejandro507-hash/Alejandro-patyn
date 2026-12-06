@@ -1,0 +1,56 @@
+class Automovil:
+    """Clase que representa un automóvil del mundo real."""
+
+    def __init__(self, marca, modelo, anio, color):
+        # Atributos (características del automóvil)
+        self.marca = marca
+        self.modelo = modelo
+        self.anio = anio
+        self.color = color
+        self.encendido = False  # Estado inicial apagado
+
+    # Método 1: Encender el vehículo
+    def encender(self):
+        if not self.encendido:
+            self.encendido = True
+            print(f"El {self.marca} {self.modelo} ha sido encendido.")
+        else:
+            print(f"El {self.marca} {self.modelo} ya estaba encendido.")
+
+    # Método 2: Apagar el vehículo
+    def apagar(self):
+        if self.encendido:
+            self.encendido = False
+            print(f"El {self.marca} {self.modelo} ha sido apagado.")
+        else:
+            print(f"El {self.marca} {self.modelo} ya estaba apagado.")
+
+    # Método 3: Mostrar toda la información del automóvil
+    def mostrar_informacion(self):
+        estado = "Encendido" if self.encendido else "Apagado"
+        print("-----------------------------")
+        print(f"Marca:  {self.marca}")
+        print(f"Modelo: {self.modelo}")
+        print(f"Año:    {self.anio}")
+        print(f"Color:  {self.color}")
+        print(f"Estado: {estado}")
+        print("-----------------------------")
+
+
+# Creación de al menos dos objetos diferentes a partir de la clase
+if __name__ == "__main__":
+    # Objeto 1
+    auto1 = Automovil("Toyota", "Corolla", 2022, "Blanco")
+
+    # Objeto 2
+    auto2 = Automovil("Chevrolet", "Spark", 2020, "Rojo")
+
+    # Uso de los métodos con el Objeto 1
+    auto1.mostrar_informacion()
+    auto1.encender()
+    auto1.mostrar_informacion()
+
+    # Uso de los métodos con el Objeto 2
+    auto2.mostrar_informacion()
+    auto2.encender()
+    auto2.apagar()
